@@ -1,0 +1,36 @@
+# Environment variables
+.env
+.env.*
+
+# Python cache
+pycache/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Test cache
+.pytest_cache/
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# Secrets
+secrets.json
+config.ini
